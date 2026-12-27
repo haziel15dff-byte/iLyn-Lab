@@ -1,4 +1,4 @@
-# ELECTRO-LAB-360
+# iLyn-Lab
 
 Aprender electrónica reparando aparatos reales mediante casos prácticos y construyendo proyectos.
 
